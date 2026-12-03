@@ -22,6 +22,16 @@ jobs:
           echo "Verificando estructura del proyecto:"
           ls -la ..
 
+          # Reto opcional
+      - name: Validar existencia de README.md
+        run: |
+          if [ -f "README.md" ]; then
+            echo "Validación exitosa: README.md existe."
+          else
+            echo "Error: falta el archivo README.md"
+            exit 1
+          fi
+
       - name: Validar existencia de README.md
         run: |
           if [ -f "README.md" ]; then
